@@ -1,0 +1,72 @@
+{
+  "plans": [
+    {
+      "id": 1,
+      "name": "Basic",
+      "price": 25,
+      "description": "Gym floor and locker room access, 1 fitness assessment."
+    },
+    {
+      "id": 2,
+      "name": "Pro",
+      "price": 45,
+      "description": "Everything in Basic, group classes, pool, sauna, 2 trainer sessions per month, 5% store discount."
+    },
+    {
+      "id": 3,
+      "name": "VIP",
+      "price": 75,
+      "description": "Everything in Pro, 8 trainer sessions per month, personal locker, 10% store discount."
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Whey Protein 2 kg",
+      "category": "protein",
+      "price": 49.99
+    },
+    {
+      "id": 2,
+      "name": "Creatine Monohydrate 300 g",
+      "category": "protein",
+      "price": 24.99
+    },
+    {
+      "id": 3,
+      "name": "Pre-Workout Energy",
+      "category": "pre",
+      "price": 29.99
+    },
+    {
+      "id": 4,
+      "name": "Daily Multivitamin",
+      "category": "vit",
+      "price": 14.99
+    },
+    {
+      "id": 5,
+      "name": "Protein Shaker 700 ml",
+      "category": "gear",
+      "price": 7.99
+    },
+    {
+      "id": 6,
+      "name": "Training Gloves",
+      "category": "gear",
+      "price": 29.99
+    },
+    {
+      "id": 7,
+      "name": "Lifting Belt",
+      "category": "gear",
+      "price": 34.99
+    },
+    {
+      "id": 8,
+      "name": "Resistance Bands Set",
+      "category": "gear",
+      "price": 16.99
+    }
+  ]
+}

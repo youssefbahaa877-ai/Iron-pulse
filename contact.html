@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="IronPulse Gym - membership plans, supplements and gym gear." />
+  <title>Contact | IronPulse Gym</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html"><img src="images/logo.svg" alt="IronPulse logo" /> IronPulse</a>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="plans.html">Plans</a></li>
+          <li><a href="store.html">Store</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-banner">
+    <div class="container">
+      <h1>Join or contact us</h1>
+      <p>Tell us which plan you want and we will get back to you within one day.</p>
+    </div>
+  </div>
+
+  <section>
+    <div class="container grid-2">
+
+      <!-- Sign-up form (validated by script.js, then by process_signup.php) -->
+      <form class="form-box" id="signup-form" action="process_signup.php" method="post" novalidate="novalidate"> <!-- sends data to PHP; our own validation replaces the browser's -->
+        <h2>Sign-up form</h2> <!-- form title -->
+        <label for="name">Full name</label> <!-- caption linked to the input -->
+        <input type="text" id="name" name="name" placeholder="Your name" /> <!-- user input; its name is the key PHP reads -->
+        <small class="error" id="name-error"></small> <!-- JavaScript writes the error here -->
+        <label for="email">Email</label> <!-- caption linked to the input -->
+        <input type="email" id="email" name="email" placeholder="you@example.com" /> <!-- user input; its name is the key PHP reads -->
+        <small class="error" id="email-error"></small> <!-- JavaScript writes the error here -->
+        <label for="phone">Phone</label> <!-- caption linked to the input -->
+        <input type="tel" id="phone" name="phone" placeholder="01XXXXXXXXX" /> <!-- user input; its name is the key PHP reads -->
+        <small class="error" id="phone-error"></small> <!-- JavaScript writes the error here -->
+        <label for="plan">Plan</label> <!-- caption for the list -->
+        <select id="plan" name="plan"> <!-- the value sent is the plan id in the database -->
+          <option value="1">Basic - $25 / month</option> <!-- plan 1 -->
+          <option value="2" selected="selected">Pro - $45 / month</option> <!-- plan 2, default -->
+          <option value="3">VIP - $75 / month</option> <!-- plan 3 -->
+        </select> <!-- end of list -->
+        <p id="plan-info"></p> <!-- filled by AJAX from data.json -->
+        <label for="msg">Message (optional)</label> <!-- caption linked to the input -->
+        <textarea id="msg" name="message" rows="5" cols="30" placeholder="Tell us your training goal"></textarea> <!-- user input; its name is the key PHP reads -->
+        <small class="error" id="msg-error"></small> <!-- JavaScript writes the error here -->
+        <button class="btn" type="submit">Send request</button> <!-- submits the form -->
+      </form>
+
+      <div>
+        <h2>Visit the gym</h2>
+        <ul class="info-list"> <!-- contact details, same as the footer -->
+          <li><strong>Address:</strong> 12 Fitness Street, Alexandria</li> <!-- gym address -->
+          <li><strong>Phone:</strong> +20 3 000 0000</li> <!-- gym phone -->
+          <li><strong>Email:</strong> hello@ironpulse.example</li> <!-- gym email -->
+          <li><strong>Hours:</strong> Sat - Thu 6 AM - 11 PM, Fri 2 PM - 11 PM</li> <!-- opening hours -->
+        </ul>
+        <p class="mt"> <!-- spacing now comes from style.css -->Not sure which plan is right? Visit us for a free tour and a trial session.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>IronPulse Gym</h3>
+          <p>Train hard, eat smart, recover well. Everything a gym member needs in one place.</p>
+        </div>
+        <div>
+          <h3>Opening hours</h3>
+          <ul>
+            <li>Sat - Thu: 6:00 AM - 11:00 PM</li>
+            <li>Friday: 2:00 PM - 11:00 PM</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Find us</h3>
+          <ul>
+            <li>12 Fitness Street, Alexandria</li>
+            <li>Phone: +20 3 000 0000</li>
+            <li>Email: hello@ironpulse.example</li>
+          </ul>
+        </div>
+      </div>
+      <p class="copyright">&#169; 2026 IronPulse Gym. Student project - Gym User Portal.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script> <!-- loads the external JavaScript after the page content -->
+</body>
+</html>

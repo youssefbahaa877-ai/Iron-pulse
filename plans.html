@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="IronPulse Gym - membership plans, supplements and gym gear." />
+  <title>Membership Plans | IronPulse Gym</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html"><img src="images/logo.svg" alt="IronPulse logo" /> IronPulse</a>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="plans.html" class="active">Plans</a></li>
+          <li><a href="store.html">Store</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-banner">
+    <div class="container">
+      <h1>Membership plans</h1>
+      <p>Three plans, no hidden fees. Upgrade or cancel any time.</p>
+    </div>
+  </div>
+
+  <!-- ===== Plan cards ===== -->
+  <section>
+    <div class="container">
+      <div class="grid-3">
+
+        <div class="plan-card">
+          <h3>Basic</h3>
+          <p>For members who want gym access</p>
+          <div class="price">$25 <small>/ month</small></div>
+          <ul>
+            <li>Gym floor access</li>
+            <li>Locker room access</li>
+            <li>Open 6 AM - 11 PM</li>
+            <li>1 fitness assessment</li>
+          </ul>
+          <a class="btn btn-outline" href="contact.html?plan=1">Select plan</a> <!-- sends plan id 1 to the form -->
+        </div>
+
+        <div class="plan-card featured">
+          <h3>Pro</h3>
+          <p>For members who train every week</p>
+          <div class="price">$45 <small>/ month</small></div>
+          <ul>
+            <li>Everything in Basic</li>
+            <li>Group classes included</li>
+            <li>Pool and sauna access</li>
+            <li>2 trainer sessions per month</li>
+          </ul>
+          <a class="btn" href="contact.html?plan=2">Select plan</a> <!-- sends plan id 2 to the form -->
+        </div>
+
+        <div class="plan-card">
+          <h3>VIP</h3>
+          <p>For members who want the full experience</p>
+          <div class="price">$75 <small>/ month</small></div>
+          <ul>
+            <li>Everything in Pro</li>
+            <li>8 trainer sessions per month</li>
+            <li>Personal locker</li>
+            <li>10% off in the store</li>
+          </ul>
+          <a class="btn btn-outline" href="contact.html?plan=3">Select plan</a> <!-- sends plan id 3 to the form -->
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Comparison table ===== -->
+  <section class="section-alt">
+    <div class="container">
+      <div class="section-title">
+        <h2>Compare the plans</h2>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Facility</th><th>Basic</th><th>Pro</th><th>VIP</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Gym floor</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+            <tr><td>Locker</td><td>Shared</td><td>Shared</td><td>Personal</td></tr>
+            <tr><td>Group classes</td><td>No</td><td>Yes</td><td>Yes</td></tr>
+            <tr><td>Pool</td><td>No</td><td>Yes</td><td>Yes</td></tr>
+            <tr><td>Sauna</td><td>No</td><td>Yes</td><td>Yes</td></tr>
+            <tr><td>Personal trainer sessions</td><td>0</td><td>2 / month</td><td>8 / month</td></tr>
+            <tr><td>Store discount</td><td>No</td><td>5%</td><td>10%</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section>
+    <div class="container">
+      <div class="section-title">
+        <h2>Questions about plans</h2>
+      </div>
+      <details>
+        <summary>Can I change my plan later?</summary>
+        <p>Yes. You can move to a higher or lower plan at the start of any month.</p>
+      </details>
+      <details>
+        <summary>Is there a joining fee?</summary>
+        <p>No. You only pay the monthly price of the plan you choose.</p>
+      </details>
+      <details>
+        <summary>Can I freeze my membership?</summary>
+        <p>You can freeze it for up to 30 days per year if you are travelling or injured.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>IronPulse Gym</h3>
+          <p>Train hard, eat smart, recover well. Everything a gym member needs in one place.</p>
+        </div>
+        <div>
+          <h3>Opening hours</h3>
+          <ul>
+            <li>Sat - Thu: 6:00 AM - 11:00 PM</li>
+            <li>Friday: 2:00 PM - 11:00 PM</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Find us</h3>
+          <ul>
+            <li>12 Fitness Street, Alexandria</li>
+            <li>Phone: +20 3 000 0000</li>
+            <li>Email: hello@ironpulse.example</li>
+          </ul>
+        </div>
+      </div>
+      <p class="copyright">&#169; 2026 IronPulse Gym. Student project - Gym User Portal.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script> <!-- loads the external JavaScript after the page content -->
+</body>
+</html>
